@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>메인페이지</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="wrap">
+        <div class="card">
+            <h1>메인 페이지</h1>
+            <p class="desc">소셜 로그인 후 사용자 상태를 확인하는 페이지입니다.</p>
+
+            <!-- 로그인 상태 출력 -->
+             <div class="authBox auth-box">
+                로그인 상태 확인 중...
+             </div>
+             <div class="btn-group">
+                <a href="./login.html" class="link0btn">로그인 페이지로</a>
+                <button id="logoutBtn" class="logout-btn">로그아웃</button>
+             </div>
+        </div>
+    </div>
+    <script type="module" src="js/auth-state.js"></script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+body {
+    font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, "Helvetica Neue", "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+    background: #f5f6f8;
+    color: #222;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.wrap {
+    max-width: 500px;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #cdcdcd;
+}
+
+.wrap h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.wrap .desc {
+    font-size: 18px;
+    font-weight: 500;
+    color: steelblue;
+}
+
+.wrap .auth-box {
+    padding: 10px 0;
+    text-align: center;
+    background: #cdcdcd;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.wrap .btn-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 18px;
+    padding: 20px;
+    text-align: center;
+    border: 2px solid #ccc;
+    border-width: 2px 0;
+}
+
+.wrap .btn-group>* {
+    padding: 10px;
+    background: #222;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 10px;
+    border: none;
+}
+
+.wrap .btn-group a {
+    background: slateblue;
+}
+
+.login-wrap {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    background: #fff;
+    border-radius: 20px;
+    padding: 36px 28px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.login-card h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.desc {
+    text-align: center;
+    color: #666;
+    margin-bottom: 28px;
+    line-height: 1.6;
+}
+
+.social-login {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.social-btn {
+    width: 100%;
+    min-height: 56px;
+    padding: 0 16px;
+    border-radius: 14px;
+    border: 1px solid #ddd;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.social-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+}
+
+.social-btn span {
+    white-space: nowrap;
+}
+
+.social-icon {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+.google-btn {
+    background: #fff;
+    color: #222;
+    border: 1px solid #dadce0;
+}
+
+.kakao-btn {
+    background: #fee500;
+    color: #191919;
+    border: none;
+}
+
+.login-message {
+    margin-top: 18px;
+    text-align: center;
+    color: #666;
+    min-height: 24px;
+}
